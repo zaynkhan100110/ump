@@ -281,13 +281,6 @@ The application brand artwork is in `frontend/logo.svg`; the browser-tab icon is
 `frontend/favicon.svg`. Both are vector SVG files and are served by Flask from
 the frontend static directory. The HTML page links the favicon and Apple touch icon.
 
-## Release validation
-
-The release archive is source-tested in the build environment with Python bytecode
-compilation and the URL-normalization test suite. Full Flask API tests and live
-platform downloads must also be run in the target deployment environment with
-`backend/requirements.txt` installed. External platform behavior (including Rumble
-403 responses and Bilibili CDN errors) cannot be guaranteed by a local unit test.
 
 ## Scaling and operational boundary
 
